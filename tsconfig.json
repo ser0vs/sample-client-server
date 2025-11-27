@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",          // or ES2015+
+    "module": "ESNext",          // for ESM syntax
+    "esModuleInterop": true,     // needed for default imports
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "strict": true,
+    "skipLibCheck": true
+  }
+}

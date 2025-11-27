@@ -1,0 +1,23 @@
+{
+  "name": "sample-client-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start-server": "node server.js",
+    "start-client": "node client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "isomorphic-ws": "^5.0.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
